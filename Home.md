@@ -2,7 +2,7 @@ Welcome to the matebooke2019kernel wiki!
 
 @ubuntu 22.04LTS:
 
-cd /home/river   
+cd /home/river/github   
 git clone https://github.com/riverzhou/matebooke2019kernel.git   
 
 docker pull ubuntu
