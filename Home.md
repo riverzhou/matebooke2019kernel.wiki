@@ -40,5 +40,3 @@ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- O=build modules_install
 result:   
 kernel@  /boot   
 modules@  /lib/modules   
-
-
