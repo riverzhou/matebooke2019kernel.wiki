@@ -6,7 +6,6 @@ docker pull ubuntu
 
 docker run -td --detach\
    --hostname ubuntu.riverzhou.cn\
-   --restart always\
    --name ubuntu\
    --volume /home/river/github:/github\
    --shm-size 1024m\
