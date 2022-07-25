@@ -46,3 +46,21 @@ make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- O=build modules_install
 result:   
 kernel@  /boot   
 modules@  /lib/modules   
+
+--------------------
+build busybox:
+
+cd /home/river/github   
+git clone https://github.com/riverzhou/busybox   
+cd busybox
+mkdir build
+
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- O=build mbe19_defconfig
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- O=build menuconfig
+make ARCH=arm64 CROSS_COMPILE=aarch64-linux-gnu- O=build -j9
+
+--------------------
+build initrd.gz
+
+gzip -cd ../initrd.gz | cpio -imd
+find . | cpio -H newc -o | gzip -9 > ../initrd.gz
